@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flower Stall</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background-color: #fff5f7;
+        }
+
+        header {
+            background: #e91e63;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        nav {
+            background: #c2185b;
+            text-align: center;
+            padding: 10px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 15px;
+            font-weight: bold;
+        }
+
+        .container {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            margin: 30px;
+        }
+
+        .card {
+            background: white;
+            width: 250px;
+            margin: 15px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px gray;
+            overflow: hidden;
+            text-align: center;
+        }
+
+        .card img {
+            width: 100%;
+            height: 220px;
+            object-fit: cover;
+        }
+
+        .card h2 {
+            color: #e91e63;
+            margin: 10px;
+        }
+
+        .card p {
+            padding: 10px;
+        }
+
+        .price {
+            color: green;
+            font-size: 20px;
+            font-weight: bold;
+        }
+
+        button {
+            background: #e91e63;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            margin: 15px;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #c2185b;
+        }
+
+        footer {
+            background: #e91e63;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>🌸 Fresh Flower Stall 🌸</h1>
+    <p>Beautiful Flowers for Every Occasion</p>
+</header>
+
+<nav>
+    <a href="#">Home</a>
+    <a href="#">Flowers</a>
+    <a href="#">Offers</a>
+    <a href="#">Contact</a>
+</nav>
+
+<div class="container">
+
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1490750967868-88aa4486c946?w=500" alt="Rose">
+        <h2>Red Roses</h2>
+        <p>Fresh and beautiful roses.</p>
+        <p class="price">₹250 / Bouquet</p>
+        <button>Buy Now</button>
+    </div>
+
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1468327768560-75b778cbb551?w=500" alt="Lily">
+        <h2>White Lilies</h2>
+        <p>Elegant lilies for special occasions.</p>
+        <p class="price">₹300 / Bouquet</p>
+        <button>Buy Now</button>
+    </div>
+
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1501004318641-b39e6451bec6?w=500" alt="Sunflower">
+        <h2>Sunflowers</h2>
+        <p>Bright and cheerful flowers.</p>
+        <p class="price">₹200 / Bouquet</p>
+        <button>Buy Now</button>
+    </div>
+
+</div>
+
+<footer>
+    <h3>Contact Us</h3>
+    <p>📍 Flower Market, Your City</p>
+    <p>📞 +91 9876543210</p>
+    <p>📧 flowershop@email.com</p>
+</footer>
+
+</body>
+</html>
